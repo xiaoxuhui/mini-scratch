@@ -1,5 +1,7 @@
 # 灵感积木 · 简易 Scratch
 
+[打开网页版](https://38.47.238.74/game-hub/games/mini-scratch/index.html) · [下载游戏大厅 APK](https://38.47.238.74/game-hub/game-hub.apk)
+
 一个中文图形编程工作台。v0.5.0 在变量分类加入列表、末尾添加、替换、插入、删除及列表取值；提供79个积木盒入口、独立事件脚本、具名参数、自定义角色/背景和录音素材。
 
 [GitHub 源码](https://github.com/xiaoxuhui/mini-scratch)；MIT 许可，原创角色图形随代码一起授权。可作为游戏大厅的独立动态资源安装。
